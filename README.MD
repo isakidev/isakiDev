@@ -66,13 +66,6 @@ Soy un apasionado "nerd" autoproclamado 🤓 que **ama todo lo relacionado con l
 ### 🖥️ Entorno de Desarrollo  
 <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" />
 
-### 📚 Aprendiendo y Reforzando habilidades
-<img src="https://skillicons.dev/icons?i=vim" height="40" alt="Vim" />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=css" height="40" alt="Css" />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=godot" height="40" alt="Godot" />
-
 </div>
 
 ---
